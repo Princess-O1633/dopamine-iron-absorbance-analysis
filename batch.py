@@ -8,7 +8,7 @@ folder_path = r'OneDrive_2_10-10-2025\Day 4'
 files = glob.glob(os.path.join(folder_path, '*.xlsx'))
 
 # Ask user for wavelength range once
-focus_min = int(input("Enter MINIMUM wavelength (nm): "))
+focus_min = int(input("Enter MINIMUM wavelength (nm): ")) # 500
 focus_max = int(input("Enter MAXIMUM wavelength (nm): "))
 
 # Loop through all files

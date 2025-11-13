@@ -22,8 +22,8 @@ print(f'Columns: {df.columns}')
 df = df.rename(columns={df.columns[0]: "Wavelength"})
 
 # Filter within wavelength range
-focus_min = input(int("Enter minimum wavelength (nm): "))
-focus_max = input(int("Enter maximum wavelength (nm): "))
+focus_min = int(input("Enter minimum wavelength (nm): "))
+focus_max = int(input("Enter maximum wavelength (nm): "))
 
 df_range = df[(df["Wavelength"] >= focus_min) & (df["Wavelength"] <= focus_max)]
 
