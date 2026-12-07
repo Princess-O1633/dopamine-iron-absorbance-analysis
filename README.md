@@ -1,7 +1,6 @@
 # Dopamine-Iron Absorbance Analysis
 
-Python scripts developed to process and analyze absorbance
-spectra from dopamine-iron and peptide experiments.
+Python scripts developed to process and analyze absorbance spectra from dopamine-iron and peptide experiments.
 
 ## Analysis
 - Absorbance data cleaning and wavelength filtering
@@ -9,10 +8,12 @@ spectra from dopamine-iron and peptide experiments.
 - Maximum absorbance and peak wavelength identification
 - Spectral visualization and Excel export
 
-## Scripts
-- `main.py` — single-file spectral analysis
-- `batch.py` — batch processing of experimental scans
-- `pt2.py` — analysis of dopamine-iron oxidation experiments
+## Repository structure
+- `scripts/` — single-file and batch spectral analysis scripts, including earlier versions
+- `outputs/` — exported spectra and plots
+- Experimental folders — original scans and processed data
+
+Run scripts from the repository root and adjust the input paths as needed.
 
 ## Dependencies
 - pandas
